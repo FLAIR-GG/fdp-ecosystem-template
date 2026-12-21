@@ -7,7 +7,7 @@
 >
 > **A new bank FDP:** *Use this template*, enable Pages and run the deploy (steps 1–3 below). Then serve the
 > IRIs from the website, `scripts/set-base.sh https://flair-gg.github.io/<repository>/fdp/`, replace every
-> `XXX` and `bank.example.org`, and register `<siteUrl>fdp/index/` (fetch URL `<siteUrl>fdp/index/catalog.ttl`)
+> `XXX` and `bank.example.org`, and register `<siteUrl>fdp/index/catalog.ttl#fdp`
 > in the FLAIR-GG Lean FDP Index at <https://germplasm.linkeddata.systems/>.
 
 Start your own static [FAIR Data Point](https://specs.fairdatapoint.org/) ecosystem: Turtle metadata in a GitHub repository, served by GitHub Pages, with a browsable website, self-service contributions and automatic FAIR assessment. No server needed.

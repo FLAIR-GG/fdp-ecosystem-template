@@ -9,7 +9,7 @@
 @prefix pim:     <http://www.w3.org/2000/10/swap/pim/doc#> .
 @prefix vcard:   <http://www.w3.org/2006/vcard/ns#> .
 @prefix ejp:     <https://w3id.org/ejp-rd/vocabulary#> .
-@prefix :        <https://raw.githubusercontent.com/LeanFDP/fdp-ecosystem-template/main/fdp/index/> .
+@prefix :        <https://raw.githubusercontent.com/LeanFDP/fdp-ecosystem-template/main/fdp/index/catalog.ttl#> .
 
 # The FAIR Data Point of one FLAIR-GG germplasm bank. Replace every XXX.
 #
@@ -19,13 +19,14 @@
 #   - fdp:metadataCatalog next to fdp:hasCatalog: the Index and FDP clients follow metadataCatalog;
 #   - dcat:contactPoint with vcard:url: the VP groups everything it finds by this contact URL.
 
-<https://raw.githubusercontent.com/LeanFDP/fdp-ecosystem-template/main/fdp/index/>
+# This FDP is a hash IRI in this document, like every catalog, so it dereferences to this Turtle.
+:fdp
     a fdp:MetadataService, fdp:FAIRDataPoint, r3d:Repository ;
     dcterms:title "FDP Ecosystem Template: XXX full name of the germplasm bank"@en ;
     dcterms:description "XXX What the bank is, who runs it and what it conserves."@en ;
     dcterms:publisher :publisher-curator ;
     # Both addresses identify this FDP: the canonical IRI and the website that serves it (with text/turtle).
-    dcterms:identifier "https://raw.githubusercontent.com/LeanFDP/fdp-ecosystem-template/main/fdp/index/" ,
+    dcterms:identifier "https://raw.githubusercontent.com/LeanFDP/fdp-ecosystem-template/main/fdp/index/catalog.ttl#fdp" ,
         "https://fdp.semscape.org/fdp-ecosystem-template/" ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
