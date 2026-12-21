@@ -1,5 +1,15 @@
 # FDP Ecosystem Template
 
+> **FLAIR-GG copy.** This fork holds a FLAIR-GG germplasm-bank skeleton instead of the Wikidata example:
+> `fdp/index/catalog.ttl` is the bank's FDP and `fdp/catalogs/catalog.ttl` its collections, with the three
+> standard FLAIR-GG data services (SPARQL endpoint, IUCN lookup, collecting-site coordinates). The
+> properties the FLAIR-GG FDP Index and Virtual Platform rely on are explained in comments in both files.
+>
+> **A new bank FDP:** *Use this template*, enable Pages and run the deploy (steps 1–3 below). Then serve the
+> IRIs from the website, `scripts/set-base.sh https://flair-gg.github.io/<repository>/fdp/`, replace every
+> `XXX` and `bank.example.org`, and register `<siteUrl>fdp/index/` (fetch URL `<siteUrl>fdp/index/catalog.ttl`)
+> in the FLAIR-GG Lean FDP Index at <https://germplasm.linkeddata.systems/>.
+
 Start your own static [FAIR Data Point](https://specs.fairdatapoint.org/) ecosystem: Turtle metadata in a GitHub repository, served by GitHub Pages, with a browsable website, self-service contributions and automatic FAIR assessment. No server needed.
 
 Part of [Lean FDP](https://github.com/LeanFDP) (formerly StaticFDP): FAIR Data Points that run on a forge, without servers or containers.

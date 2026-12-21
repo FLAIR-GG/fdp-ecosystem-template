@@ -6,14 +6,14 @@
   "siteUrl": "https://fdp.semscape.org/fdp-ecosystem-template/",
   "baseIri": "https://raw.githubusercontent.com/LeanFDP/fdp-ecosystem-template/main/fdp/",
   "indexFolder": "index",
-  "headline": "Every way to get the *data* you need",
-  "description": "A static FAIR Data Point that describes every way to obtain each resource: portals, APIs, SPARQL endpoints, bulk dumps, cloud buckets and copies in aggregators.",
+  "headline": "Every way to get the *germplasm* data of this bank",
+  "description": "The FAIR Data Point of a FLAIR-GG germplasm bank: its collections, and every way to query them (SPARQL endpoint and REST lookups), as found by the FLAIR-GG FDP Index and Virtual Platform.",
   "keywords": [
     "FAIR Data Point",
+    "FLAIR-GG",
+    "germplasm",
     "DCAT",
-    "data access",
-    "SPARQL",
-    "FAIR"
+    "SPARQL"
   ],
   "maintainer": {
     "name": "Andra Waagmeester",
