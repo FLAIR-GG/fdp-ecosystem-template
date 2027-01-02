@@ -262,7 +262,9 @@ def main():
         seen(p, date[:10])
         for f in files.split():
             mm = re.match(r"fdp/([^/]+)/", f)
-            if not mm or mm.group(1) == "vocab":
+            # Only folders that hold a catalog (fdp/<folder>/catalog.ttl) are catalogs; others,
+            # e.g. vocab/ or a rights/ folder of licence pages, are not.
+            if not mm or mm.group(1) == "vocab" or not os.path.isfile(os.path.join(ROOT, "fdp", mm.group(1), "catalog.ttl")):
                 continue
             folder = mm.group(1)
             c = catalogs.setdefault(folder, {"addedBy": login, "added": date[:10], "contributors": []})
